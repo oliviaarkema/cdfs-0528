@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20260901">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261130">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -80,11 +80,12 @@
   .flavor-section-cream .flavor-section-headline,
   .flavor-section-white .flavor-section-headline { color: var(--dark-brown); }
   .flavor-section-dark  .flavor-section-headline { color: #fff; }
-  .flavor-section-headline em { font-style: italic; color: var(--green-bright); }
+  .flavor-section-headline em { font-style: italic; color: var(--green-text); }
+  .flavor-section-dark .flavor-section-headline em { color: var(--green-bright); }
   .flavor-section-sub { font-size: .95rem; font-weight: 300; line-height: 1.7; }
   .flavor-section-cream .flavor-section-sub,
   .flavor-section-white .flavor-section-sub { color: var(--text-muted); }
-  .flavor-section-dark  .flavor-section-sub { color: rgba(255,255,255,.55); }
+  .flavor-section-dark  .flavor-section-sub { color: rgba(255,255,255,.8); }
 
   /* ── Flavor Grid ───────────────────────────────── */
   .flavor-grid {
@@ -118,7 +119,8 @@
   .f-card-placeholder-icon { opacity: .35; }
   .f-card-placeholder-text {
     font-family: var(--font-sans); font-size: .6rem; font-weight: 700;
-    letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.5);
+    letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.9);
+    background: rgba(28,22,12,.55); padding: 5px 12px; border-radius: 20px;
   }
 
   .f-card-body { padding: 16px 18px 20px; }
@@ -132,7 +134,7 @@
   .f-card-desc { font-size: .78rem; font-weight: 300; line-height: 1.55; }
   .flavor-section-cream .f-card-desc,
   .flavor-section-white .f-card-desc { color: var(--text-muted); }
-  .flavor-section-dark  .f-card-desc { color: rgba(255,255,255,.5); }
+  .flavor-section-dark  .f-card-desc { color: rgba(255,255,255,.8); }
 
   .seasonal-badge {
     position: absolute; top: 10px; right: 10px;
@@ -148,9 +150,9 @@
     font-family: var(--font-serif); font-size: clamp(1.8rem, 3vw, 2.6rem);
     font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 14px;
   }
-  .ic-cta-headline em { font-style: italic; color: var(--green-bright); }
+  .ic-cta-headline em { font-style: italic; color: #8be27a; }
   .ic-cta-body {
-    font-size: .98rem; color: rgba(255,255,255,.6); font-weight: 300;
+    font-size: .98rem; color: rgba(255,255,255,.85); font-weight: 300;
     max-width: 480px; margin: 0 auto 32px; line-height: 1.72;
   }
   .ic-cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
@@ -177,7 +179,7 @@
   .f-card.info-open .f-info-toggle-icon { transform: rotate(45deg); }
   .flavor-section-dark .f-info-toggle {
     border-top-color: rgba(255,255,255,.12);
-    color: rgba(255,255,255,.6);
+    color: rgba(255,255,255,.85);
   }
   .flavor-section-dark .f-info-toggle:hover { color: #fff; }
   .flavor-section-dark .f-info-toggle-icon { background: rgba(255,255,255,.2); }
@@ -203,7 +205,7 @@
     letter-spacing: .14em; text-transform: uppercase;
     color: var(--text-muted); margin-bottom: 6px;
   }
-  .flavor-section-dark .f-info-section-label { color: rgba(255,255,255,.35); }
+  .flavor-section-dark .f-info-section-label { color: rgba(255,255,255,.8); }
   .f-info-allergen-row { display: flex; flex-wrap: wrap; gap: 4px; }
   .f-allergen {
     font-family: var(--font-sans); font-size: .52rem; font-weight: 700;
@@ -220,7 +222,7 @@
     font-size: .72rem; color: var(--text-muted);
     line-height: 1.65; font-weight: 300; margin: 0;
   }
-  .flavor-section-dark .f-info-ing-text { color: rgba(255,255,255,.45); }
+  .flavor-section-dark .f-info-ing-text { color: rgba(255,255,255,.8); }
 
   /* Camera icon shorthand */
   .cam { display:block; }
@@ -449,7 +451,7 @@
       <div class="f-card reveal">
         <div class="f-card-photo"><div class="f-card-placeholder" style="background:linear-gradient(135deg,#fde68a,#fbbf24);">
           <svg class="f-card-placeholder-icon cam" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(0,0,0,.3)" stroke-width="1.5"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
-          <span class="f-card-placeholder-text" style="color:rgba(0,0,0,.3);">Photo Coming Soon</span>
+          <span class="f-card-placeholder-text">Photo Coming Soon</span>
         </div></div>
         <div class="f-card-body"><div class="f-card-name">Lemon Cheesecake Bar</div><div class="f-card-desc">Lemon ice cream with a graham cracker ribbon and cheesecake pieces.</div></div>
       </div>
@@ -652,7 +654,7 @@
       <div class="f-card reveal">
         <div class="f-card-photo"><div class="f-card-placeholder" style="background:linear-gradient(135deg,#f3d27a,#f0c050);">
           <svg class="f-card-placeholder-icon cam" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(0,0,0,.3)" stroke-width="1.5"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
-          <span class="f-card-placeholder-text" style="color:rgba(0,0,0,.3);">Photo Coming Soon</span>
+          <span class="f-card-placeholder-text">Photo Coming Soon</span>
         </div></div>
         <div class="f-card-body"><div class="f-card-name">Vanilla Chocolate Chip</div><div class="f-card-desc">Premium vanilla ice cream with chocolate chips.</div></div>
       </div>
@@ -940,8 +942,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.4); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.55); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–9pm<br>Kitchen: Mon–Sat 10am–7pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–9pm<br>Kitchen: Mon–Sat 10am–7pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">

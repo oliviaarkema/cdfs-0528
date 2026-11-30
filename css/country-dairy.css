@@ -45,7 +45,9 @@
   --terracotta:     #754a3a;
   --terracotta-light: #c49b8a;
   --text-body:      #3a3228;
-  --text-muted:     #7a6f62;
+  --text-muted:     #6e6356;
+  --green-light:    #8be27a; /* accessible green for text on dark green or photos */
+  --green-text:     #2a7f1e; /* accessible green for text/buttons on light or white text */
 
   --font-serif: 'BookmanStd', Georgia, 'Times New Roman', serif;
   --font-sans:  'BookmanStd', Georgia, serif;
@@ -252,7 +254,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   display: block;
   letter-spacing: .01em;
 }
-.hand-label-light { color: rgba(255,255,255,.65); }
+.hand-label-light { color: rgba(255,255,255,.8); }
 
 /* ============================================================
    ORGANIC INTRO VISUAL — polaroid stack
@@ -453,7 +455,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-sans);
   font-size: .78rem;
   font-weight: 600;
-  color: rgba(255,255,255,.72);
+  color: rgba(255,255,255,.8);
   letter-spacing: .07em;
   text-transform: uppercase;
   transition: background .15s, color .15s;
@@ -500,7 +502,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   white-space: nowrap;
 }
 .btn-primary {
-  background: var(--green-bright);
+  background: var(--green-text);
   color: #fff;
 }
 .btn-primary:hover {
@@ -515,6 +517,14 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   background: #fff;
   color: var(--green-dark);
   transform: translateY(-2px);
+}
+.btn-outline-green {
+  border-color: var(--green-text);
+  color: var(--green-text);
+}
+.btn-outline-green:hover {
+  background: var(--green-text);
+  color: #fff;
 }
 .btn-dark {
   background: var(--charcoal);
@@ -561,7 +571,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   background: currentColor;
   border-radius: 2px;
 }
-.section-label-green { color: var(--green-bright); }
+.section-label-green { color: var(--green-text); }
 .section-label-terracotta { color: var(--terracotta-light); }
 .section-label-cream { color: var(--cream-dark); }
 
@@ -676,7 +686,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  color: rgba(255,255,255,.5);
+  color: rgba(255,255,255,.8);
   font-family: var(--font-sans);
   font-size: .65rem;
   letter-spacing: .15em;
@@ -975,7 +985,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ic-headline em { font-style: italic; color: var(--green-bright); }
 .ic-body {
   font-size: 1.02rem;
-  color: rgba(255,255,255,.7);
+  color: rgba(255,255,255,.8);
   line-height: 1.78;
   margin-bottom: 40px;
 }
@@ -1000,7 +1010,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   letter-spacing: .05em;
   margin-bottom: 5px;
 }
-.ic-feature-text { font-size: .78rem; color: rgba(255,255,255,.5); line-height: 1.55; }
+.ic-feature-text { font-size: .78rem; color: rgba(255,255,255,.8); line-height: 1.55; }
 
 /* ============================================================
    FARM TOURS
@@ -1217,7 +1227,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .prod-headline em { font-style: italic; color: var(--green-bright); }
 .prod-sub {
   font-size: 1rem;
-  color: rgba(255,255,255,.55);
+  color: rgba(255,255,255,.8);
   max-width: 540px;
   margin: 0 auto;
   line-height: 1.75;
@@ -1248,7 +1258,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .prod-card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(5,18,7,.85) 0%, transparent 60%);
+  background: linear-gradient(to top, rgba(5,18,7,.92) 0%, rgba(5,18,7,.7) 40%, transparent 75%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -1260,7 +1270,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-weight: 700;
   letter-spacing: .16em;
   text-transform: uppercase;
-  color: var(--green-bright);
+  color: var(--green-light);
   margin-bottom: 6px;
 }
 .prod-card-title {
@@ -1312,7 +1322,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   line-height: 1.08;
   margin-bottom: 22px;
 }
-.kf-headline em { font-style: italic; color: var(--green-bright); }
+.kf-headline em { font-style: italic; color: var(--green-light); }
 .kf-body {
   font-size: 1.05rem;
   color: rgba(255,255,255,.75);
@@ -1392,7 +1402,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ev-card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(5, 18, 7, 0.88) 0%, transparent 65%);
+  background: linear-gradient(to top, rgba(5, 18, 7, 0.94) 0%, rgba(5, 18, 7, 0.8) 45%, rgba(5, 18, 7, 0.35) 80%, rgba(5, 18, 7, 0.15) 100%);
 }
 .ev-card-content {
   position: absolute;
@@ -1402,7 +1412,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .ev-card-date {
   display: inline-block;
-  background: var(--green-bright);
+  background: var(--green-text);
   color: #fff;
   font-family: var(--font-sans);
   font-size: .65rem;
@@ -1423,7 +1433,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .ev-card-desc {
   font-size: .9rem;
-  color: rgba(255,255,255,.72);
+  color: rgba(255,255,255,.9);
   line-height: 1.65;
   margin-bottom: 24px;
 }
@@ -1434,7 +1444,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-sans);
   font-size: .78rem;
   font-weight: 700;
-  color: var(--green-bright);
+  color: var(--green-light);
   letter-spacing: .1em;
   text-transform: uppercase;
   transition: gap .2s;
@@ -1626,7 +1636,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   color: #fff;
   line-height: 1.2;
 }
-.test-location { font-size: .76rem; color: rgba(255,255,255,.5); }
+.test-location { font-size: .76rem; color: rgba(255,255,255,.8); }
 
 /* ============================================================
    FAMILY MEMORY STRIP
@@ -1831,7 +1841,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .footer-tagline {
   font-size: .88rem;
-  color: rgba(255,255,255,.5);
+  color: rgba(255,255,255,.8);
   line-height: 1.65;
   margin-bottom: 18px;
   max-width: 260px;
@@ -1844,7 +1854,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   display: flex;
   align-items: center;
   justify-content: center;
-  color: rgba(255,255,255,.6);
+  color: rgba(255,255,255,.8);
   font-size: .85rem;
   transition: all .2s;
 }
@@ -1860,7 +1870,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-weight: 700;
   letter-spacing: .18em;
   text-transform: uppercase;
-  color: rgba(255,255,255,.4);
+  color: rgba(255,255,255,.8);
   margin-bottom: 14px;
 }
 .footer-col-links {
@@ -1871,7 +1881,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .footer-col-links a {
   font-size: .88rem;
-  color: rgba(255,255,255,.6);
+  color: rgba(255,255,255,.75);
   transition: color .2s;
 }
 .footer-col-links a:hover { color: var(--green-bright); }
@@ -1883,11 +1893,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   flex-wrap: wrap;
   gap: 16px;
 }
-.footer-copy { font-size: .78rem; color: rgba(255,255,255,.3); }
+.footer-copy { font-size: .78rem; color: rgba(255,255,255,.8); }
 .footer-copy span { color: var(--green-bright); }
 .footer-bottom-links { display: flex; gap: 24px; }
-.footer-bottom-links a { font-size: .75rem; color: rgba(255,255,255,.3); transition: color .2s; }
-.footer-bottom-links a:hover { color: rgba(255,255,255,.6); }
+.footer-bottom-links a { font-size: .75rem; color: rgba(255,255,255,.8); transition: color .2s; }
+.footer-bottom-links a:hover { color: #fff; }
 
 /* ============================================================
    MOBILE MENU
@@ -1926,7 +1936,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .mobile-menu-sub {
   font-size: 1.1rem !important;
   font-weight: 400 !important;
-  color: rgba(255,255,255,.6) !important;
+  color: rgba(255,255,255,.8) !important;
   letter-spacing: .06em;
 }
 .mobile-menu-sub:hover { color: var(--green-bright) !important; }
@@ -1978,7 +1988,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .flavors-headline em { font-style: italic; color: var(--green-bright); }
 .flavors-sub {
   font-size: 1rem;
-  color: rgba(255,255,255,.62);
+  color: rgba(255,255,255,.8);
   max-width: 480px;
   margin: 0 auto 48px;
   line-height: 1.72;
