@@ -1894,7 +1894,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   gap: 16px;
 }
 .footer-copy { font-size: .78rem; color: rgba(255,255,255,.8); }
-.footer-copy span { color: var(--green-bright); }
+.footer-copy span { color: inherit; }
 .footer-bottom-links { display: flex; gap: 24px; }
 .footer-bottom-links a { font-size: .75rem; color: rgba(255,255,255,.8); transition: color .2s; }
 .footer-bottom-links a:hover { color: #fff; }
@@ -2122,4 +2122,19 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   .fs-pol-sm { width: 130px; height: 130px; }
   .fs-pol    { width: 150px; height: 150px; }
   .fs-pol-lg { width: 160px; height: 160px; }
+}
+
+/* ============================================================
+   SINGLE-COLOR LINES
+   Inline runs (links, bold lead-ins, badges) match the color of
+   the line they sit in. Links stay underlined so they remain
+   recognizable without relying on color.
+   ============================================================ */
+p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
+  color: inherit !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.fsk-drive-thru-note strong, .fsk-hours-note strong, .fav-badge {
+  color: inherit !important;
 }
