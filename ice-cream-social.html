@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261130b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261207a">
 <style>
 
       /* ── Page Hero ─────────────────────────────────── */
@@ -50,18 +50,18 @@
   .page-hero-eyebrow {
     display: inline-flex; align-items: center; gap: 10px;
     font-family: var(--font-sans); font-size: .7rem; font-weight: 700;
-    letter-spacing: .25em; text-transform: uppercase; color: var(--green-bright);
+    letter-spacing: .25em; text-transform: uppercase; color: #fff;
     margin-bottom: 20px; opacity: 0; animation: fadeUp .8s .2s forwards;
   }
   .page-hero-eyebrow-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green-bright); }
   .page-hero-title {
-    font-family: var(--font-serif); font-size: clamp(2.8rem, 6.5vw, 5rem);
-    font-weight: 700; color: #fff; line-height: 1.05;
+    font-family: var(--font-serif); font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400; color: #fff; line-height: 1.05;
     opacity: 0; animation: fadeUp .9s .4s forwards;
   }
-  .page-hero-title em { font-style: italic; color: var(--green-bright); }
+  .page-hero-title em { font-style: italic; color: inherit; }
   .page-hero-sub {
-    font-size: 1rem; font-weight: 300; color: rgba(255,255,255,.75);
+    font-size: 1rem; font-weight: 300; color: #fff;
     margin-top: 14px; opacity: 0; animation: fadeUp .9s .6s forwards;
   }
 
@@ -74,17 +74,17 @@
   .flavor-section-header { text-align: center; margin-bottom: 56px; }
   .flavor-section-headline {
     font-family: var(--font-serif);
-    font-size: clamp(1.8rem, 3vw, 2.6rem);
-    font-weight: 700; line-height: 1.12; margin-bottom: 10px;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400; line-height: 1.12; margin-bottom: 10px;
   }
   .flavor-section-cream .flavor-section-headline,
   .flavor-section-white .flavor-section-headline { color: var(--dark-brown); }
   .flavor-section-dark  .flavor-section-headline { color: #fff; }
-  .flavor-section-headline em { font-style: italic; color: var(--green-bright); }
+  .flavor-section-headline em { font-style: italic; color: inherit; }
   .flavor-section-sub { font-size: .95rem; font-weight: 300; line-height: 1.7; }
   .flavor-section-cream .flavor-section-sub,
   .flavor-section-white .flavor-section-sub { color: var(--text-muted); }
-  .flavor-section-dark  .flavor-section-sub { color: rgba(255,255,255,.8); }
+  .flavor-section-dark  .flavor-section-sub { color: #fff; }
 
   /* ── Flavor Grid ───────────────────────────────── */
   .flavor-grid {
@@ -123,13 +123,13 @@
   .f-card-placeholder-icon { opacity: .35; }
   .f-card-placeholder-text {
     font-family: var(--font-sans); font-size: .6rem; font-weight: 700;
-    letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.9);
+    letter-spacing: .16em; text-transform: uppercase; color: #fff;
     background: rgba(28,22,12,.55); padding: 5px 12px; border-radius: 20px;
   }
 
   .f-card-body { padding: 16px 18px 20px; }
   .f-card-name {
-    font-family: var(--font-serif); font-size: 1.05rem; font-weight: 700;
+    font-family: var(--font-serif); font-size: 1.05rem; font-weight: 400;
     line-height: 1.2; margin-bottom: 6px;
   }
   .flavor-section-cream .f-card-name,
@@ -138,7 +138,7 @@
   .f-card-desc { font-size: .78rem; font-weight: 300; line-height: 1.55; }
   .flavor-section-cream .f-card-desc,
   .flavor-section-white .f-card-desc { color: var(--text-muted); }
-  .flavor-section-dark  .f-card-desc { color: rgba(255,255,255,.8); }
+  .flavor-section-dark  .f-card-desc { color: #fff; }
 
   .seasonal-badge {
     position: absolute; top: 10px; right: 10px;
@@ -151,12 +151,12 @@
   /* ── CTA ───────────────────────────────────────── */
   .ic-cta { background: var(--green-dark); padding: 72px 0; text-align: center; }
   .ic-cta-headline {
-    font-family: var(--font-serif); font-size: clamp(1.8rem, 3vw, 2.6rem);
-    font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 14px;
+    font-family: var(--font-serif); font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400; color: #fff; line-height: 1.15; margin-bottom: 14px;
   }
-  .ic-cta-headline em { font-style: italic; color: var(--green-bright); }
+  .ic-cta-headline em { font-style: italic; color: inherit; }
   .ic-cta-body {
-    font-size: .98rem; color: rgba(255,255,255,.8); font-weight: 300;
+    font-size: .98rem; color: #fff; font-weight: 300;
     max-width: 480px; margin: 0 auto 32px; line-height: 1.72;
   }
   .ic-cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
@@ -366,8 +366,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">

@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261130b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261207a">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -61,19 +61,19 @@
     display: inline-flex; align-items: center; gap: 10px;
     font-family: var(--font-sans); font-size: .7rem; font-weight: 700;
     letter-spacing: .25em; text-transform: uppercase;
-    color: var(--green-bright); margin-bottom: 16px;
+    color: #fff; margin-bottom: 16px;
     opacity: 0; animation: fadeUp .8s .2s forwards;
   }
   .page-hero-eyebrow-dot { width:5px; height:5px; border-radius:50%; background:var(--green-bright); }
   .page-hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(2.6rem, 6vw, 4.8rem);
-    font-weight: 700; color: #fff; line-height: 1.0;
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400; color: #fff; line-height: 1.0;
     opacity: 0; animation: fadeUp .9s .4s forwards;
   }
-  .page-hero-title em { font-style: italic; color: var(--green-bright); }
+  .page-hero-title em { font-style: italic; color: inherit; }
   .page-hero-sub {
-    font-size: 1rem; font-weight: 300; color: rgba(255,255,255,.8);
+    font-size: 1rem; font-weight: 300; color: #fff;
     margin-top: 14px; max-width: 500px; margin-left: auto; margin-right: auto;
     opacity: 0; animation: fadeUp .9s .6s forwards;
   }
@@ -89,13 +89,13 @@
   }
   .signup-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.5vw, 2.8rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin-bottom: 14px;
   }
-  .signup-headline em { font-style: italic; color: var(--green-dark); }
+  .signup-headline em { font-style: italic; color: inherit; }
   .signup-sub {
     font-size: 1rem;
     color: var(--text-muted);
@@ -129,7 +129,7 @@
     display: inline-flex; align-items: center; gap: 8px;
     font-family: var(--font-sans); font-size: .62rem; font-weight: 700;
     letter-spacing: .2em; text-transform: uppercase;
-    color: var(--green-dark); margin-bottom: 10px;
+    color: var(--ink); margin-bottom: 10px;
   }
   .signup-card-tag::before {
     content: ''; display: block; width: 18px; height: 2px;
@@ -137,11 +137,11 @@
   }
   .signup-card-title {
     font-family: var(--font-serif);
-    font-size: 1.55rem; font-weight: 700;
+    font-size: 1.55rem; font-weight: 400;
     color: var(--dark-brown); line-height: 1.2;
     margin-bottom: 8px;
   }
-  .signup-card-title em { font-style: italic; color: var(--green-dark); }
+  .signup-card-title em { font-style: italic; color: inherit; }
   .signup-card-desc {
     font-size: .9rem; color: var(--text-muted);
     font-weight: 300; line-height: 1.7;
@@ -204,7 +204,7 @@
     font-weight: 800;
     letter-spacing: .06em;
     margin-top: 4px;
-    color: #8be27a;
+    color: #fff;
   }
   .sms-reply-bubble {
     background: var(--cream);
@@ -280,13 +280,13 @@
   .contact-copy { }
   .contact-headline {
     font-family: var(--font-serif);
-    font-size: clamp(1.8rem, 3vw, 2.6rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin-bottom: 16px;
   }
-  .contact-headline em { font-style: italic; color: var(--green-dark); }
+  .contact-headline em { font-style: italic; color: inherit; }
   .contact-body {
     font-size: 1rem; color: var(--text-muted);
     font-weight: 300; line-height: 1.82; margin-bottom: 36px;
@@ -307,7 +307,7 @@
     font-family: var(--font-sans);
     font-size: .6rem; font-weight: 700;
     letter-spacing: .18em; text-transform: uppercase;
-    color: var(--green-dark); margin-bottom: 3px;
+    color: var(--ink); margin-bottom: 3px;
   }
   .contact-detail-value {
     font-size: .92rem; color: var(--dark-brown);
@@ -326,7 +326,7 @@
   .contact-hours-title {
     font-family: var(--font-sans); font-size: .65rem; font-weight: 700;
     letter-spacing: .2em; text-transform: uppercase;
-    color: var(--green-dark); margin-bottom: 20px;
+    color: var(--ink); margin-bottom: 20px;
   }
   .hours-row {
     display: flex; justify-content: space-between;
@@ -339,7 +339,7 @@
   .hours-row strong { font-weight: 600; }
   .hours-open {
     font-family: var(--font-sans); font-size: .65rem; font-weight: 700;
-    letter-spacing: .1em; text-transform: uppercase; color: var(--green-dark);
+    letter-spacing: .1em; text-transform: uppercase; color: var(--ink);
   }
 
   /* ── Responsive ────────────────────────────────── */
@@ -522,7 +522,7 @@
 </section>
 
 <!-- ===================== CHECKERBOARD DIVIDER ===================== -->
-<div style="height:28px; background-image:linear-gradient(45deg,#074d1a 25%,transparent 25%,transparent 75%,#074d1a 75%),linear-gradient(45deg,#074d1a 25%,transparent 25%,transparent 75%,#074d1a 75%); background-size:28px 28px; background-position:0 0,14px 14px; background-color:#f8f3eb;"></div>
+<div style="height:28px; background-image:linear-gradient(45deg,#0b6722 25%,transparent 25%,transparent 75%,#0b6722 75%),linear-gradient(45deg,#0b6722 25%,transparent 25%,transparent 75%,#0b6722 75%); background-size:28px 28px; background-position:0 0,14px 14px; background-color:#f8f3eb;"></div>
 
 <!-- ===================== CONTACT / HOURS ===================== -->
 <section class="contact-section section" aria-label="Contact Info">
@@ -651,8 +651,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">

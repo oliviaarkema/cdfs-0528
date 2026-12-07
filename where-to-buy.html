@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261130b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261207a">
 <link rel="stylesheet" href="css/leaflet.css">
 <style>
 
@@ -67,17 +67,17 @@
     display: inline-flex; align-items: center; gap: 10px;
     font-family: var(--font-sans); font-size: .7rem; font-weight: 700;
     letter-spacing: .25em; text-transform: uppercase;
-    color: var(--green-bright); margin-bottom: 16px;
+    color: #fff; margin-bottom: 16px;
     opacity: 0; animation: fadeUp .8s .2s forwards;
   }
   .page-hero-eyebrow-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green-bright); }
   .page-hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(2.6rem, 6vw, 4.8rem);
-    font-weight: 700; color: #fff; line-height: 1.0;
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400; color: #fff; line-height: 1.0;
     opacity: 0; animation: fadeUp .9s .4s forwards;
   }
-  .page-hero-title em { font-style: italic; color: var(--green-bright); }
+  .page-hero-title em { font-style: italic; color: inherit; }
 
   /* ── Search Bar ────────────────────────────────── */
   .wtb-search-wrap {
@@ -99,7 +99,7 @@
     font-weight: 700;
     letter-spacing: .18em;
     text-transform: uppercase;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     white-space: nowrap;
   }
   .wtb-search-field-wrap {
@@ -170,7 +170,7 @@
   }
   .wtb-ac-item:last-child { border-bottom: none; }
   .wtb-ac-item:hover, .wtb-ac-item.focused { background: var(--cream); }
-  .wtb-ac-item strong { color: var(--green-dark); font-weight: 700; }
+  .wtb-ac-item strong { color: var(--ink); font-weight: 700; }
 
   /* ── Filter Chips ──────────────────────────────── */
   .wtb-filters {
@@ -261,13 +261,13 @@
     font-weight: 700;
     letter-spacing: .16em;
     text-transform: uppercase;
-    color: var(--green-dark);
+    color: var(--ink);
     margin-bottom: 4px;
   }
   .wtb-list-title {
     font-family: var(--font-serif);
     font-size: 1.15rem;
-    font-weight: 700;
+    font-weight: 400;
     color: var(--dark-brown);
   }
   .wtb-retailer-list { flex: 1; }
@@ -285,7 +285,7 @@
   .wtb-retailer-name {
     font-family: var(--font-serif);
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 400;
     color: var(--dark-brown);
     margin-bottom: 3px;
   }
@@ -302,7 +302,7 @@
     font-weight: 700;
     letter-spacing: .1em;
     text-transform: uppercase;
-    color: var(--green-dark);
+    color: var(--ink);
     margin-bottom: 8px;
   }
   .wtb-retailer-tags {
@@ -321,8 +321,8 @@
   }
   .wtb-tag--sells-icecream  { background: #e8f5ee; color: #1a5c30; }
   .wtb-tag--serves-icecream { background: #d4f0e4; color: #145228; }
-  .wtb-tag--dairy           { background: #fdf3e3; color: #7a4a10; }
-  .wtb-tag--uses-products   { background: #e8f0fd; color: #1a3a7a; }
+  .wtb-tag--dairy           { background: var(--cream); color: var(--ink); }
+  .wtb-tag--uses-products   { background: var(--cream); color: var(--ink); }
 
   /* ── No Results ────────────────────────────────── */
   .wtb-empty {
@@ -346,7 +346,7 @@
     display: flex; align-items: center; justify-content: center;
     cursor: pointer;
   }
-  .wtb-pin--default  { background: var(--green-dark, #074d1a); }
+  .wtb-pin--default  { background: var(--green-dark, #0b6722); }
   .wtb-pin--active   { background: #c0392b; }
 
   /* Leaflet popup style override */
@@ -359,7 +359,7 @@
   .wtb-popup-name {
     font-family: var(--font-serif);
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 400;
     color: var(--dark-brown);
     margin-bottom: 4px;
   }
@@ -499,7 +499,7 @@
 </div>
 
 <!-- ===================== CHECKERBOARD DIVIDER ===================== -->
-<div style="height:28px; background-image:linear-gradient(45deg,#074d1a 25%,transparent 25%,transparent 75%,#074d1a 75%),linear-gradient(45deg,#074d1a 25%,transparent 25%,transparent 75%,#074d1a 75%); background-size:28px 28px; background-position:0 0,14px 14px; background-color:#f8f3eb;"></div>
+<div style="height:28px; background-image:linear-gradient(45deg,#0b6722 25%,transparent 25%,transparent 75%,#0b6722 75%),linear-gradient(45deg,#0b6722 25%,transparent 25%,transparent 75%,#0b6722 75%); background-size:28px 28px; background-position:0 0,14px 14px; background-color:#f8f3eb;"></div>
 
 <!-- ===================== PRODUCTS CTA ===================== -->
 <section style="background:var(--warm-white); padding:80px 0;">
@@ -561,8 +561,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">
@@ -621,7 +621,7 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 // Farm pin
 const farmIcon = L.divIcon({
   className: '',
-  html: `<div style="width:36px;height:36px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#074d1a;border:3px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.35);"></div>`,
+  html: `<div style="width:36px;height:36px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#0b6722;border:3px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.35);"></div>`,
   iconSize: [36, 36],
   iconAnchor: [18, 36],
   popupAnchor: [0, -38],

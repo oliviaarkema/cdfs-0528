@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261130b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261207a">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -73,7 +73,7 @@
     font-weight: 700;
     letter-spacing: .25em;
     text-transform: uppercase;
-    color: var(--green-bright);
+    color: #fff;
     margin-bottom: 20px;
     opacity: 0;
     animation: fadeUp .8s .2s forwards;
@@ -81,19 +81,19 @@
   .page-hero-eyebrow-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green-bright); }
   .page-hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(2.8rem, 6.5vw, 5.2rem);
-    font-weight: 700;
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400;
     color: #fff;
     line-height: 1.05;
     letter-spacing: .01em;
     opacity: 0;
     animation: fadeUp .9s .4s forwards;
   }
-  .page-hero-title em { font-style: italic; color: var(--green-bright); }
+  .page-hero-title em { font-style: italic; color: inherit; }
   .page-hero-sub {
     font-size: 1rem;
     font-weight: 300;
-    color: rgba(255,255,255,.75);
+    color: #fff;
     margin-top: 16px;
     opacity: 0;
     animation: fadeUp .9s .6s forwards;
@@ -118,7 +118,7 @@
     font-family: var(--font-sans);
     font-size: .78rem;
     font-weight: 600;
-    color: rgba(255,255,255,.88);
+    color: #fff;
     letter-spacing: .04em;
   }
   .info-bar-item svg { flex-shrink: 0; opacity: .7; }
@@ -155,13 +155,13 @@
   .fsk-overview-copy { }
   .fsk-overview-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.2vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin-bottom: 22px;
   }
-  .fsk-overview-headline em { font-style: italic; color: var(--green-dark); }
+  .fsk-overview-headline em { font-style: italic; color: inherit; }
   .fsk-overview-body {
     font-size: 1rem;
     color: var(--text-muted);
@@ -247,16 +247,16 @@
   .fsk-menu-copy { }
   .fsk-menu-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.2vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: #fff;
     line-height: 1.15;
     margin-bottom: 18px;
   }
-  .fsk-menu-headline em { font-style: italic; color: var(--green-bright); }
+  .fsk-menu-headline em { font-style: italic; color: inherit; }
   .fsk-menu-body {
     font-size: 1rem;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     line-height: 1.8;
     margin-bottom: 36px;
     font-weight: 300;
@@ -280,12 +280,12 @@
     font-weight: 700;
     letter-spacing: .1em;
     text-transform: uppercase;
-    color: rgba(255,255,255,.9);
+    color: #fff;
     margin-bottom: 6px;
   }
   .fsk-service-card-text {
     font-size: .78rem;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     line-height: 1.5;
     font-weight: 300;
   }
@@ -296,7 +296,7 @@
     padding: 14px 18px;
     margin-bottom: 32px;
     font-size: .84rem;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     font-weight: 300;
     line-height: 1.6;
   }
@@ -327,13 +327,13 @@
   }
   .fsk-hours-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.2vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin-bottom: 10px;
   }
-  .fsk-hours-headline em { font-style: italic; color: var(--green-dark); }
+  .fsk-hours-headline em { font-style: italic; color: inherit; }
   .fsk-hours-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -352,7 +352,7 @@
     font-weight: 700;
     letter-spacing: .18em;
     text-transform: uppercase;
-    color: var(--green-dark);
+    color: var(--ink);
     margin-bottom: 28px;
     display: flex;
     align-items: center;
@@ -393,7 +393,7 @@
     display: block;
     font-style: normal;
     font-size: .72rem;
-    color: var(--text-muted);
+    color: inherit;
     opacity: .7;
     margin-top: 2px;
   }
@@ -439,16 +439,16 @@
   .fsk-find-copy { }
   .fsk-find-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.2vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: #fff;
     line-height: 1.15;
     margin-bottom: 22px;
   }
-  .fsk-find-headline em { font-style: italic; color: var(--green-bright); }
+  .fsk-find-headline em { font-style: italic; color: inherit; }
   .fsk-find-address {
     font-size: 1rem;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     line-height: 1.8;
     margin-bottom: 32px;
     font-weight: 300;
@@ -460,7 +460,7 @@
     font-weight: 700;
     letter-spacing: .18em;
     text-transform: uppercase;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     margin-bottom: 6px;
   }
   .fsk-find-actions { display: flex; gap: 14px; flex-wrap: wrap; }
@@ -642,7 +642,7 @@
 <!-- wavy divider -->
 <div class="wavy-divider" style="background:#fdfaf5;">
   <svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,25 C200,50 400,5 720,28 C1000,48 1200,10 1440,22 L1440,50 L0,50 Z" fill="#1c1c1c"/>
+    <path d="M0,25 C200,50 400,5 720,28 C1000,48 1200,10 1440,22 L1440,50 L0,50 Z" fill="#0b6722"/>
   </svg>
 </div>
 
@@ -768,7 +768,7 @@
         </div>
         <div class="fsk-find-address reveal reveal-delay-2">
           <strong>Phone</strong>
-          <a href="tel:2312590515" style="color:rgba(255,255,255,.8);">(231) 259-0515</a>
+          <a href="tel:2312590515" style="color:#fff;">(231) 259-0515</a>
         </div>
         <div class="fsk-find-actions reveal reveal-delay-3">
           <a href="https://maps.google.com/?q=Country+Dairy+3724+S+80th+Ave+New+Era+MI" target="_blank" rel="noopener" class="btn btn-primary">Get Directions</a>
@@ -833,8 +833,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">

@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261130b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261207a">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -73,7 +73,7 @@
     font-weight: 700;
     letter-spacing: .25em;
     text-transform: uppercase;
-    color: var(--green-bright);
+    color: #fff;
     margin-bottom: 20px;
     opacity: 0;
     animation: fadeUp .8s .2s forwards;
@@ -81,19 +81,19 @@
   .page-hero-eyebrow-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green-bright); }
   .page-hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(3rem, 7vw, 5.5rem);
-    font-weight: 700;
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400;
     color: #fff;
     line-height: 1.0;
     letter-spacing: .01em;
     opacity: 0;
     animation: fadeUp .9s .4s forwards;
   }
-  .page-hero-title em { font-style: italic; color: var(--green-bright); }
+  .page-hero-title em { font-style: italic; color: inherit; }
   .page-hero-sub {
     font-size: 1rem;
     font-weight: 300;
-    color: rgba(255,255,255,.75);
+    color: #fff;
     margin-top: 18px;
     max-width: 560px;
     margin-left: auto;
@@ -114,13 +114,13 @@
   }
   .es-intro-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.5vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin-bottom: 18px;
   }
-  .es-intro-headline em { font-style: italic; color: var(--green-dark); }
+  .es-intro-headline em { font-style: italic; color: inherit; }
   .es-intro-body {
     font-size: 1.02rem;
     color: var(--text-muted);
@@ -162,7 +162,7 @@
     font-weight: 700;
     letter-spacing: .2em;
     text-transform: uppercase;
-    color: var(--green-dark);
+    color: var(--ink);
     margin-bottom: 14px;
   }
   .es-venue-tag::before {
@@ -174,13 +174,13 @@
   }
   .es-venue-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.2vw, 2.8rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin-bottom: 18px;
   }
-  .es-venue-headline em { font-style: italic; color: var(--green-dark); }
+  .es-venue-headline em { font-style: italic; color: inherit; }
   .es-venue-body {
     font-size: 1rem;
     color: var(--text-muted);
@@ -232,16 +232,16 @@
   }
   .es-occasions-headline {
     font-family: var(--font-serif);
-    font-size: clamp(1.8rem, 3vw, 2.8rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: #fff;
     line-height: 1.15;
     margin-bottom: 14px;
   }
-  .es-occasions-headline em { font-style: italic; color: var(--green-bright); }
+  .es-occasions-headline em { font-style: italic; color: inherit; }
   .es-occasions-sub {
     font-size: 1rem;
-    color: rgba(255,255,255,.8);
+    color: #fff;
     font-weight: 300;
     margin-bottom: 44px;
     max-width: 560px;
@@ -263,7 +263,7 @@
     font-weight: 700;
     letter-spacing: .13em;
     text-transform: uppercase;
-    color: rgba(255,255,255,.75);
+    color: #fff;
   }
 
   /* ── CTA ────────────────────────────────────────── */
@@ -278,13 +278,13 @@
   }
   .es-cta-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2rem, 3.5vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.12;
     margin-bottom: 18px;
   }
-  .es-cta-headline em { font-style: italic; color: var(--green-dark); }
+  .es-cta-headline em { font-style: italic; color: inherit; }
   .es-cta-body {
     font-size: 1rem;
     color: var(--text-muted);
@@ -305,7 +305,7 @@
   .es-cta-contact-name {
     font-family: var(--font-serif);
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: 400;
     color: var(--dark-brown);
     font-style: italic;
   }
@@ -315,7 +315,7 @@
     font-weight: 700;
     letter-spacing: .18em;
     text-transform: uppercase;
-    color: var(--green-dark);
+    color: var(--ink);
   }
   .es-cta-actions {
     display: flex;
@@ -471,7 +471,7 @@
 <!-- ===================== OCCASIONS STRIP ===================== -->
 <div class="wavy-divider" style="background:#f8f3eb;">
   <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,20 C360,55 720,0 1080,35 C1260,52 1380,18 1440,28 L1440,60 L0,60 Z" fill="#074d1a"/>
+    <path d="M0,20 C360,55 720,0 1080,35 C1260,52 1380,18 1440,28 L1440,60 L0,60 Z" fill="#0b6722"/>
   </svg>
 </div>
 <section class="es-occasions section" aria-label="Event Occasions">
@@ -499,7 +499,7 @@
 </section>
 
 <!-- ===================== CONTACT CTA ===================== -->
-<div class="wavy-divider" style="background:#074d1a;">
+<div class="wavy-divider" style="background:#0b6722;">
   <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M0,20 C360,55 720,0 1080,35 C1260,52 1380,18 1440,28 L1440,60 L0,60 Z" fill="#f8f3eb"/>
   </svg>
@@ -572,8 +572,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">

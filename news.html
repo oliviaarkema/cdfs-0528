@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cause:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261130b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261207a">
 <style>
 
   /* ── Masthead ──────────────────────────────────── */
@@ -64,14 +64,14 @@
   }
   .news-masthead-title {
     font-family: var(--font-serif);
-    font-size: clamp(2.8rem, 6vw, 5.5rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.0;
     letter-spacing: -.01em;
     margin-bottom: 10px;
   }
-  .news-masthead-title em { font-style: italic; color: var(--green-dark); }
+  .news-masthead-title em { font-style: italic; color: inherit; }
   .news-masthead-rule {
     display: flex;
     align-items: center;
@@ -117,7 +117,7 @@
   }
   .news-tab:hover { color: var(--dark-brown); }
   .news-tab.active {
-    color: var(--green-dark);
+    color: var(--ink);
     border-bottom-color: var(--green-dark);
   }
 
@@ -218,7 +218,7 @@
     border-radius: 3px;
   }
   .news-article-cat--community { background: #e8f5ee; color: #1a5c30; }
-  .news-article-cat--events    { background: #fdf3e3; color: #7a4a10; }
+  .news-article-cat--events    { background: var(--cream); color: var(--ink); }
   .news-article-cat--dairy     { background: #e8eef8; color: #1a3a6c; }
   .news-article-cat--icecream  { background: #fce8f3; color: #7a1a50; }
   .news-article-cat--health    { background: #f0eaf8; color: #4a2a7a; }
@@ -233,7 +233,7 @@
 
   .news-article-headline {
     font-family: var(--font-serif);
-    font-weight: 700;
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.18;
     margin-bottom: 10px;
@@ -275,7 +275,7 @@
     font-weight: 600;
     letter-spacing: .08em;
     text-transform: uppercase;
-    color: var(--green-dark);
+    color: var(--ink);
     margin-top: auto;
   }
   .news-article-byline::before {
@@ -336,13 +336,13 @@
   }
   .news-videos-headline {
     font-family: var(--font-serif);
-    font-size: clamp(1.8rem, 3vw, 2.6rem);
-    font-weight: 700;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400;
     color: var(--dark-brown);
     line-height: 1.15;
     margin: 10px 0 12px;
   }
-  .news-videos-headline em { font-style: italic; color: var(--green-dark); }
+  .news-videos-headline em { font-style: italic; color: inherit; }
   .news-videos-sub {
     font-size: .95rem;
     color: var(--text-muted);
@@ -407,12 +407,12 @@
   }
   .news-cta-headline {
     font-family: var(--font-serif);
-    font-size: clamp(1.8rem, 3vw, 2.6rem);
-    font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 12px;
+    font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+    font-weight: 400; color: #fff; line-height: 1.15; margin-bottom: 12px;
   }
-  .news-cta-headline em { font-style: italic; color: var(--green-bright); }
+  .news-cta-headline em { font-style: italic; color: inherit; }
   .news-cta-body {
-    font-size: .95rem; color: rgba(255,255,255,.8);
+    font-size: .95rem; color: #fff;
     font-weight: 300; line-height: 1.75; margin-bottom: 32px;
   }
 
@@ -668,7 +668,7 @@
 </section>
 
 <!-- ===================== NEWSLETTER CTA ===================== -->
-<div style="height:28px; background-image:linear-gradient(45deg,#074d1a 25%,transparent 25%,transparent 75%,#074d1a 75%),linear-gradient(45deg,#074d1a 25%,transparent 25%,transparent 75%,#074d1a 75%); background-size:28px 28px; background-position:0 0,14px 14px; background-color:#f8f3eb;"></div>
+<div style="height:28px; background-image:linear-gradient(45deg,#0b6722 25%,transparent 25%,transparent 75%,#0b6722 75%),linear-gradient(45deg,#0b6722 25%,transparent 25%,transparent 75%,#0b6722 75%); background-size:28px 28px; background-position:0 0,14px 14px; background-color:#f8f3eb;"></div>
 <section class="news-cta section" aria-label="Newsletter Signup">
   <div class="news-cta-texture"></div>
   <div class="container">
@@ -731,8 +731,8 @@
           <li><a href="mailto:info@countrydairyfarmstore.com">info@countrydairyfarmstore.com</a></li>
         </ul>
         <div style="margin-top:20px;">
-          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:rgba(255,255,255,.75); line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">
