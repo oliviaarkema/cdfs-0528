@@ -2150,10 +2150,10 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
    One button style, one corner radius, clean photos, static ticker.
    ============================================================ */
 
-/* Buttons: brand green, ink text, uppercase sans, small rounded rectangle */
+/* Buttons: accessible green, white text (4.9:1, WCAG AA), uppercase sans */
 .btn, .btn-primary, .btn-outline, .btn-outline-green, .btn-dark, .btn-terracotta {
-  background: var(--green-bright);
-  color: var(--ink);
+  background: #2a7f1e;
+  color: #fff;
   border: none;
   border-radius: 6px;
   padding: 14px 28px;
@@ -2162,13 +2162,17 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   font-size: .8rem;
   letter-spacing: .1em;
   text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
 }
 .btn:hover, .btn-primary:hover, .btn-outline:hover, .btn-outline-green:hover,
 .btn-dark:hover, .btn-terracotta:hover {
-  background: #4fc23c;
-  color: var(--ink);
+  background: var(--green-dark);
+  color: #fff;
   transform: none;
 }
+/* On dark green sections, a thin white edge keeps the button distinct */
+.products .btn, .flavors-section .btn, .ice-cream .btn, .testimonials .btn,
+.hero .btn, .kitchen-feature .btn { box-shadow: inset 0 0 0 1px rgba(255,255,255,.55); }
 
 /* Section labels: plain small caps, no leading rule */
 .section-label::before { display: none; }
@@ -2277,3 +2281,60 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   .marquee-item:nth-child(n+3) { display: none; }
   .marquee-item:nth-child(2) .marquee-dot { display: none; }
 }
+
+/* Certification logos: matching white tiles */
+.cert-strip { background: var(--green-dark); padding: 40px 48px 56px; }
+.cert-strip::before { display: none; }
+.cert-logos { gap: 24px; }
+.cert-divider { display: none; }
+.cert-logo-item {
+  width: 168px;
+  height: 104px;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  justify-content: center;
+  padding: 16px 22px;
+  opacity: 1;
+  transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s;
+}
+.cert-logo-item:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,.24); }
+.cert-logo {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  border-radius: 0;
+  mix-blend-mode: normal;
+  filter: none;
+}
+@media (max-width: 768px) {
+  .cert-logos { gap: 14px; }
+  .cert-logo-item { width: 100px; height: 68px; padding: 10px 12px; }
+}
+
+/* Ice cream flavors: one static, centered set of white chips */
+.flavor-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 920px;
+  margin: 0 auto 48px;
+  padding: 0;
+}
+.flavor-list .flavor-chip {
+  background: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+.flavors-hero-img { box-shadow: var(--shadow-soft); }
