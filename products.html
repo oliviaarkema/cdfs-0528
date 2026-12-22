@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261222a">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261222b">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -125,6 +125,12 @@
     transition: transform .5s ease;
   }
   .p-card:hover .p-card-img { transform: scale(1.04); }
+  .p-card-img-wrap--pack { position: relative; background: #fff; }
+  .p-card-img--pack { object-fit: contain; padding: 14px 0 6px; }
+  .p-card:hover .p-card-img--pack { transform: scale(1.03); }
+  .p-card-seal { position: absolute; top: 14px; right: 14px; width: 70px; height: 70px; font-size: .5rem; }
+  .p-card-seal strong { font-size: 1.2rem; }
+  .p-card-tile { height: 210px; }
   .p-card-body {
     padding: 20px 22px 24px;
     flex: 1;
@@ -512,7 +518,7 @@
 <body>
 
 <!-- ===================== NAVIGATION ===================== -->
-<nav class="nav scrolled" id="nav">
+<nav class="navbar scrolled" id="nav">
   <div class="nav-left">
     <ul class="nav-links-left">
       <li><a href="our-story.html">Our Story</a></li>      <li><a href="farm-store-kitchen.html">Farm Store Kitchen</a></li>
@@ -595,8 +601,9 @@
       <!-- Milk & Cream -->
       <a href="milk.html" class="p-card-link-wrap reveal">
         <div class="p-card">
-          <div class="p-card-img-wrap">
-            <img src="assets/images/vitamin-d-milk.webp" alt="Country Dairy Vitamin D whole milk" class="p-card-img" loading="lazy">
+          <div class="p-card-img-wrap p-card-img-wrap--pack">
+            <img src="assets/images/vitamin-d-milk.webp" alt="Country Dairy Vitamin D whole milk" class="p-card-img p-card-img--pack" loading="lazy">
+            <div class="seal p-card-seal"><strong>8g</strong>Protein</div>
           </div>
           <div class="p-card-body">
             <div class="p-card-name">Milk &amp; Cream</div>
@@ -628,8 +635,9 @@
       <!-- Sour Cream & Chip Dip -->
       <div class="p-card-bare reveal reveal-delay-2" id="cultured">
         <div class="p-card">
-          <div class="p-card-img-wrap">
-            <img src="assets/images/sour-cream-dip.jpeg" alt="Country Dairy sour cream and chip dip in 16 oz containers" class="p-card-img" loading="lazy">
+          <div class="p-card-img-wrap label-tile p-card-tile" role="img" aria-label="Country Dairy sour cream and chip dip label">
+            <img src="assets/logo.png" alt="" class="label-tile-logo">
+            <div class="label-shield"><span class="label-shield-name">Sour Cream</span><span class="label-shield-sub">&amp; Chip Dip</span></div>
           </div>
           <div class="p-card-body">
             <div class="p-card-name">Sour Cream &amp; Chip Dip</div>
@@ -644,8 +652,9 @@
       <!-- Butter -->
       <div class="p-card-bare reveal" id="butter">
         <div class="p-card">
-          <div class="p-card-img-wrap">
-            <img src="assets/images/Cammie's Cart.jpg" alt="Country Dairy farmhouse butter" class="p-card-img" loading="lazy">
+          <div class="p-card-img-wrap label-tile p-card-tile" role="img" aria-label="Country Dairy farmhouse butter label">
+            <img src="assets/logo.png" alt="" class="label-tile-logo">
+            <div class="label-shield"><span class="label-shield-name">Farmhouse</span><span class="label-shield-sub">Butter</span></div>
           </div>
           <div class="p-card-body">
             <div class="p-card-name">Butter</div>
@@ -1077,7 +1086,7 @@
         </ul>
         <div style="margin-top:20px;">
           <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–4pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">

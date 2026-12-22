@@ -30,12 +30,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261222a">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261222b">
 </head>
 <body>
 
 <!-- ===================== NAVIGATION ===================== -->
-<nav class="nav" id="nav">
+<nav class="navbar" id="nav">
   <div class="nav-left">
     <ul class="nav-links-left">
       <li><a href="our-story.html">Our Story</a></li>      <li><a href="farm-store-kitchen.html">Farm Store Kitchen</a></li>
@@ -282,7 +282,9 @@
         </div>
       </a>
       <a href="products.html" class="prod-card" style="text-decoration:none;">
-        <img src="assets/images/Cammie's Cart.jpg" alt="Farm butter and cheese" loading="lazy">
+        <div class="label-tile prod-card-tile" role="img" aria-label="Country Dairy butter label">
+          <img src="assets/logo.png" alt="" class="label-tile-logo">
+        </div>
         <div class="prod-card-overlay">
           <div class="prod-card-label">Artisan</div>
           <div class="prod-card-title">Farmhouse Butter</div>
@@ -427,6 +429,7 @@
           class="hist-img-main reveal"
           loading="lazy"
         >
+        <div class="seal hist-seal">Since<strong>1907</strong></div>
         <div class="polaroid polaroid-tilt-r hist-polaroid-float reveal reveal-delay-2" style="position:absolute; bottom:-20px; right:-28px; width:180px; height:180px; z-index:4;">
           <img src="assets/images/Fleet of Trucks.jpg" alt="Country Dairy fleet" style="height:100%;" loading="lazy">
           <div class="polaroid-caption">Five Generations</div>
@@ -475,33 +478,41 @@
         From timeless classics to seasonal favorites, our homemade ice cream is crafted in small batches with rich flavor and simple ingredients.
       </p>
 
-    <div class="flavors-img-wrap reveal reveal-delay-1">
-      <img src="assets/images/CDIceCream.jpg" alt="Homemade ice cream" class="flavors-hero-img" loading="lazy">
-    </div>
-
-    <ul class="flavor-list reveal reveal-delay-2" aria-label="Ice cream flavors">
-      <li class="flavor-chip">A Moo's Mint</li>
-      <li class="flavor-chip">Butter Churn Pecan</li>
-      <li class="flavor-chip">Calfe-Nated Cow</li>
-      <li class="flavor-chip">Cowconut Cream</li>
-      <li class="flavor-chip">Dutch Chocolate</li>
-      <li class="flavor-chip">Grandpa's Vanilla</li>
-      <li class="flavor-chip">HayDay</li>
-      <li class="flavor-chip">Hoofprints</li>
-      <li class="flavor-chip">Michigan Black Cherry</li>
-      <li class="flavor-chip">Mint Mookies</li>
-      <li class="flavor-chip">Mom's Cookie Dough</li>
-      <li class="flavor-chip">Mooey Gooey Fudge</li>
-      <li class="flavor-chip">Mookies N Cream</li>
-      <li class="flavor-chip">Nutty Java Moo</li>
-      <li class="flavor-chip">Peanut "Udder" Bliss</li>
-      <li class="flavor-chip">Raspberry Roundup</li>
-      <li class="flavor-chip">Simply Chile Chocolate</li>
-      <li class="flavor-chip">Simply Lemon Blueberry</li>
-      <li class="flavor-chip">Simply Supercow</li>
-      <li class="flavor-chip">Strawberry Cheesecake</li>
-      <li class="flavor-chip">Triple Cho-Cow-Late</li>
+    <ul class="flavor-tiles reveal reveal-delay-2" aria-label="Featured ice cream flavors">
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_grandpas-vanilla.jpg" alt="Grandpa's Vanilla ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Grandpa's Vanilla</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_dutch-chocolate.jpg" alt="Dutch Chocolate ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Dutch Chocolate</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_michigan_black_cherry.jpg" alt="Michigan Black Cherry ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Michigan Black Cherry</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_mint-mookies.jpg" alt="Mint Mookies ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Mint Mookies</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_butter-churn-pecan.jpg" alt="Butter Churn Pecan ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Butter Churn Pecan</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_mookies_cream.jpg" alt="Mookies N Cream ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Mookies N Cream</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_hayday.jpg" alt="HayDay ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">HayDay</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
+      <li class="flavor-tile">
+        <img src="assets/images/product-photo-ice-cream_strawberry-cheesecake.jpg" alt="Strawberry Cheesecake ice cream" loading="lazy">
+        <div class="label-shield"><span class="label-shield-name">Strawberry Cheesecake</span><span class="label-shield-sub">Ice Cream</span></div>
+      </li>
     </ul>
+    <p class="flavors-more reveal">Plus Hoofprints, Raspberry Roundup, Nutty Java Moo, seasonal flavors and more.</p>
 
     <div class="flavors-actions reveal reveal-delay-3">
       <a href="icecream.html" class="btn btn-primary">See All Flavors</a>
@@ -556,7 +567,7 @@
         </ul>
         <div style="margin-top:20px;">
           <div style="font-family:var(--font-sans); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; margin-bottom:6px;">Hours</div>
-          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–6pm<br>Sunday: Closed</div>
+          <div style="font-size:.82rem; color:#fff; line-height:1.6;">Farm Store &amp; Ice Cream: Mon–Sat 9am–6pm<br>Kitchen: Mon–Sat 10am–4pm<br>Sunday: Closed</div>
         </div>
       </div>
       <div class="footer-col--inline">
