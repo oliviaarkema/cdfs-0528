@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/* breakfast bar shows from Jan 4, 2027 */if(new Date()>=new Date(2027,0,4))document.documentElement.classList.add("show-announce");</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VGZPW8CSP3"></script>
 <script>
@@ -30,15 +31,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261222g">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261222h">
 </head>
 <body>
 
 <!-- ===================== ANNOUNCEMENT BAR ===================== -->
 <div class="announce-bar" role="region" aria-label="Announcement">
   <p class="announce-text">
-    <span class="announce-long">Farm Store Kitchen breakfast starts January 4, 2027.</span>
-    <span class="announce-short">Breakfast starts Jan 4, 2027.</span>
+    Now serving breakfast.
     <a href="assets/files/BreakfastMenu2027.pdf" target="_blank" rel="noopener">View the menu</a>
   </p>
 </div>
@@ -251,15 +251,12 @@
 </section>
 
 <!-- ===================== FARM STORE KITCHEN ===================== -->
-<div class="wavy-divider wavy-divider-kitchen" style="background-image:url('assets/images/burger-and-chips.png'); background-size:cover; background-position:center; background-attachment:fixed;">
-  <svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <rect width="1440" height="50" fill="rgba(5,18,7,0.62)"/>
-    <path fill-rule="evenodd" d="M0,0 L1440,0 L1440,50 L0,50 Z M0,25 C200,50 400,5 720,28 C1000,48 1200,10 1440,22 L1440,50 L0,50 Z" fill="#f8f3eb"/>
-  </svg>
-</div>
 <section class="kitchen-feature section" id="kitchen" aria-label="Farm Kitchen">
   <div class="kitchen-feature-bg"></div>
   <div class="kitchen-feature-overlay"></div>
+  <svg class="kitchen-feature-wave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,0 L1440,0 L1440,22 C1200,10 1000,48 720,28 C400,5 200,50 0,25 Z" fill="#f8f3eb"/>
+  </svg>
   <div class="kitchen-feature-content">
     <h2 class="kf-headline reveal reveal-delay-1">
       Farm Store Kitchen

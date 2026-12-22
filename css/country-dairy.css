@@ -2511,9 +2511,11 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
 /* ============================================================
    ANNOUNCEMENT BAR (above the navbar, every page)
    ============================================================ */
-:root { --bar-h: 40px; }
+:root { --bar-h: 0px; }
+html.show-announce { --bar-h: 40px; }
 body { padding-top: var(--bar-h); }
-.announce-bar {
+.announce-bar { display: none; }
+html.show-announce .announce-bar {
   position: fixed;
   top: 0; left: 0; right: 0;
   height: var(--bar-h);
@@ -2536,11 +2538,8 @@ body { padding-top: var(--bar-h); }
   text-overflow: ellipsis;
 }
 .announce-text a { font-weight: 700; margin-left: 6px; }
-.announce-short { display: none; }
 .navbar { top: var(--bar-h); }
 @media (max-width: 600px) {
-  .announce-long { display: none; }
-  .announce-short { display: inline; }
   .announce-text { font-size: .76rem; }
 }
 
@@ -2700,4 +2699,37 @@ body { padding-top: var(--bar-h); }
   .hero-panel-inner::after  { inset: 8.5px; }
   .hero .hero-sub { font-size: .95rem; }
   .hero .hero-actions .btn { width: 100%; justify-content: center; }
+}
+
+/* Kitchen feature: wave drawn inside the section (one image, one overlay, no seam) */
+.kitchen-feature-wave {
+  position: absolute;
+  top: -1px; left: 0;
+  width: 100%;
+  height: 50px;
+  display: block;
+  z-index: 1;
+}
+.kitchen-feature-content { z-index: 2; }
+
+/* Hero: panel sits left on wide screens so the cow statue stands clear on the right */
+@media (min-width: 1000px) {
+  .hero { justify-content: flex-start; }
+  .hero-content {
+    max-width: 640px;
+    margin-left: max(48px, calc((100vw - 1320px) / 2));
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .hero-bg { background-position: center 35%; }
+}
+@media (max-width: 999px) {
+  .hero-bg { background-position: 74% 30%; }
+}
+/* Phones: photo (with the cow) on top, label panel overlapping its lower edge */
+@media (max-width: 700px) {
+  .hero { height: auto; min-height: 0; display: block; background: var(--warm-white); }
+  .hero-bg, .hero-overlay { bottom: auto; height: 500px; }
+  .hero-bg { background-position: 80% 30%; }
+  .hero-content { padding: 420px 14px 48px; }
 }
