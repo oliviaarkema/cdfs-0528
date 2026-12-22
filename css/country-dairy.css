@@ -2632,3 +2632,72 @@ body { padding-top: var(--bar-h); }
   .promo-popup-body { padding: 18px 20px 22px; }
   .promo-popup-title { font-size: 1.35rem; }
 }
+
+/* ============================================================
+   HOMEPAGE HERO: cream label panel over a lighter photo
+   (same peaked-top, pointed-bottom shape as the carton label)
+   ============================================================ */
+.hero-overlay {
+  background: linear-gradient(to bottom,
+    rgba(5,18,7,.70) 0,
+    rgba(5,18,7,.30) 28%,
+    rgba(5,18,7,.18) 70%,
+    rgba(5,18,7,.30) 100%);
+}
+.hero-content { max-width: 760px; padding: 130px 24px 40px; }
+.hero-panel {
+  filter: drop-shadow(0 18px 30px rgba(0,0,0,.35));
+  opacity: 0;
+  animation: fadeUp .9s .4s forwards;
+}
+.hero-panel-inner {
+  --peak: 30px;
+  --point: 64px;
+  background: var(--warm-white);
+  clip-path: polygon(0 var(--peak), 50% 0, 100% var(--peak),
+                     100% calc(100% - var(--point)), 50% 100%, 0 calc(100% - var(--point)));
+  padding: calc(var(--peak) + 40px) 56px calc(var(--point) + 34px);
+  position: relative;
+}
+/* thin inset green rule tracing the same shape: green layer, cream layer 1.5px inside it */
+.hero-panel-inner::before,
+.hero-panel-inner::after {
+  content: "";
+  position: absolute;
+  clip-path: polygon(0 var(--peak), 50% 0, 100% var(--peak),
+                     100% calc(100% - var(--point)), 50% 100%, 0 calc(100% - var(--point)));
+  pointer-events: none;
+}
+.hero-panel-inner::before { inset: 10px; background: var(--green-dark); }
+.hero-panel-inner::after  { inset: 11.5px; background: var(--warm-white); }
+.hero-panel-inner > * { position: relative; z-index: 1; }
+.hero .hero-headline {
+  color: var(--green-dark);
+  font-size: clamp(2.2rem, 4.6vw, 3.3rem);
+  margin-bottom: 18px;
+  opacity: 1;
+  animation: none;
+}
+.hero .hero-sub {
+  color: var(--ink);
+  font-weight: 400;
+  font-size: 1rem;
+  margin: 0 auto 28px;
+  max-width: 520px;
+  opacity: 1;
+  animation: none;
+}
+.hero .hero-actions { opacity: 1; animation: none; }
+.hero .hero-panel .btn { box-shadow: none; }
+@media (max-width: 600px) {
+  .hero-content { padding: 110px 14px 30px; }
+  .hero-panel-inner {
+    --peak: 18px;
+    --point: 40px;
+    padding: calc(var(--peak) + 28px) 26px calc(var(--point) + 26px);
+  }
+  .hero-panel-inner::before { inset: 7px; }
+  .hero-panel-inner::after  { inset: 8.5px; }
+  .hero .hero-sub { font-size: .95rem; }
+  .hero .hero-actions .btn { width: 100%; justify-content: center; }
+}
