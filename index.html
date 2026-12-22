@@ -30,9 +30,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261222d">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261222e">
 </head>
 <body>
+
+<!-- ===================== ANNOUNCEMENT BAR ===================== -->
+<div class="announce-bar" role="region" aria-label="Announcement">
+  <p class="announce-text">
+    <span class="announce-long">Farm Store Kitchen breakfast starts January 4, 2027.</span>
+    <span class="announce-short">Breakfast starts Jan 4, 2027.</span>
+    <a href="assets/files/BreakfastMenu2027.pdf" target="_blank" rel="noopener">View the menu</a>
+  </p>
+</div>
 
 <!-- ===================== NAVIGATION ===================== -->
 <nav class="navbar" id="nav">
@@ -592,6 +601,26 @@
   </div>
 </footer>
 
-<script src="js/country-dairy.js"></script>
+<!-- ===================== SLEIGH RIDE POPUP (first homepage visit, through Feb 2027) ===================== -->
+<div class="promo-popup" id="sleigh-popup" data-expires="2027-03-01" data-storage-key="cd-sleigh-popup-2027" hidden>
+  <div class="promo-popup-backdrop" data-popup-close></div>
+  <div class="promo-popup-card" role="dialog" aria-modal="true" aria-labelledby="sleigh-popup-title">
+    <button type="button" class="promo-popup-close" data-popup-close aria-label="Close">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </button>
+    <img src="assets/images/sleigh-ride-popup.jpg" alt="Horse-drawn sleigh ride at Country Dairy in winter" class="promo-popup-img">
+    <div class="promo-popup-body">
+      <div class="ribbon">This Winter Only</div>
+      <h2 class="promo-popup-title" id="sleigh-popup-title">Horse-Drawn Sleigh Rides</h2>
+      <p class="promo-popup-text">Available by reservation Wednesdays through Saturdays this winter, weather permitting. Book now for your family or group.</p>
+      <div class="promo-popup-actions">
+        <a href="https://book.peek.com/s/f9fbf65a-cc8a-498b-a3e1-d1bc2df86c0d/p_e3bdr9--3ffb9b60-fc49-41c1-aecc-4ba851670279?mode=standalone" target="_blank" rel="noopener" class="btn btn-primary">Book a Sleigh Ride</a>
+        <a href="farm-tours.html#seasonal-tours" class="promo-popup-link">See details</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/country-dairy.js?v=20261222"></script>
 </body>
 </html>

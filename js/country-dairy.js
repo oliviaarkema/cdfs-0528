@@ -103,3 +103,53 @@ const statObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.5 });
 const statsEl = document.querySelector('.intro-stats');
 if (statsEl) statObserver.observe(statsEl);
+
+// ── Promo popup: shows once per browser, until its expiry date ──
+(function () {
+  const popup = document.getElementById('sleigh-popup');
+  if (!popup) return;
+
+  const key = popup.dataset.storageKey || 'cd-promo-popup';
+  const expires = popup.dataset.expires ? new Date(popup.dataset.expires + 'T00:00:00') : null;
+  if (expires && new Date() >= expires) return;
+
+  let seen = false;
+  try { seen = localStorage.getItem(key) === '1'; } catch (e) { /* storage blocked: show once per page load */ }
+  if (seen) return;
+
+  const closeBtn = popup.querySelector('.promo-popup-close');
+  let lastFocus = null;
+
+  function open() {
+    lastFocus = document.activeElement;
+    popup.hidden = false;
+    requestAnimationFrame(() => popup.classList.add('open'));
+    document.body.style.overflow = 'hidden';
+    try { localStorage.setItem(key, '1'); } catch (e) {}
+    closeBtn.focus();
+    document.addEventListener('keydown', onKey);
+  }
+
+  function close() {
+    popup.classList.remove('open');
+    document.body.style.overflow = '';
+    document.removeEventListener('keydown', onKey);
+    setTimeout(() => { popup.hidden = true; }, 250);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  function onKey(e) {
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key !== 'Tab') return;
+    // keep keyboard focus inside the dialog
+    const f = popup.querySelectorAll('a[href], button');
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+
+  popup.querySelectorAll('[data-popup-close]').forEach(el => el.addEventListener('click', close));
+  popup.querySelectorAll('.promo-popup-actions a').forEach(el => el.addEventListener('click', close));
+
+  setTimeout(open, 1200);
+})();
