@@ -54,8 +54,8 @@
   --text-muted:     var(--ink);
 
   --font-serif: 'BookmanStd', Georgia, 'Times New Roman', serif;
-  --font-sans:  -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  --font-body:  'BookmanStd', Georgia, serif;
+  --font-sans:  'Libre Franklin', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --font-body:  var(--font-sans);
   --font-hand:  var(--font-sans);
 
   /* One corner radius for every card and photo. */
@@ -1931,9 +1931,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   pointer-events: all;
 }
 .mobile-menu a {
-  font-family: var(--font-serif);
-  font-size: 1.9rem;
-  font-weight: 400;
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 500;
   color: #fff;
   transition: color .2s;
   text-align: center;
