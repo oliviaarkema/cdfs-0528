@@ -2285,26 +2285,35 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   .marquee-item:nth-child(2) .marquee-dot { display: none; }
 }
 
-/* Certification logos: matching white tiles */
-.cert-strip { background: var(--green-dark); padding: 40px 48px 56px; }
+/* Certification logos: hanging tags, shaped like the "8G Protein" badge on our labels */
+.cert-strip { background: var(--green-dark); padding: 0 48px 64px; border-top: 3px solid var(--green-bright); }
 .cert-strip::before { display: none; }
-.cert-logos { gap: 24px; }
+.cert-logos { gap: 28px; align-items: flex-start; }
 .cert-divider { display: none; }
 .cert-logo-item {
+  position: relative;
   width: 168px;
-  height: 104px;
+  height: 178px;
   background: #fff;
-  border-radius: var(--radius);
-  box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%);
+  display: flex;
+  align-items: flex-start;
   justify-content: center;
-  padding: 16px 22px;
+  padding: 30px 26px 0;
   opacity: 1;
-  transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s;
+  transition: transform .25s cubic-bezier(.22,1,.36,1);
 }
-.cert-logo-item:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,.24); }
+.cert-logo-item::after {
+  content: '';
+  position: absolute;
+  inset: 0 7px 7px;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,-5 100,-5 100,78 50,99 0,78' fill='none' stroke='%230b6722' stroke-width='1.6' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+}
+.cert-logo-item:hover { transform: translateY(4px); }
 .cert-logo {
   width: 100%;
-  height: 100%;
+  height: 92px;
   max-width: none;
   object-fit: contain;
   border-radius: 0;
@@ -2312,8 +2321,10 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   filter: none;
 }
 @media (max-width: 768px) {
-  .cert-logos { gap: 14px; }
-  .cert-logo-item { width: 100px; height: 68px; padding: 10px 12px; }
+  .cert-strip { padding: 0 16px 48px; }
+  .cert-logos { gap: 12px; flex-wrap: nowrap; }
+  .cert-logo-item { width: 104px; height: 118px; padding: 18px 14px 0; }
+  .cert-logo { height: 58px; }
 }
 
 /* Ice cream flavors: one static, centered set of white chips */
@@ -2355,8 +2366,8 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   text-align: center;
   background: #fff;
   color: var(--ink);
-  padding: 16px 26px 30px;
-  clip-path: polygon(0 0, 100% 0, 100% 74%, 50% 100%, 0 74%);
+  padding: 24px 26px 30px;
+  clip-path: polygon(0 14%, 50% 0, 100% 14%, 100% 74%, 50% 100%, 0 74%);
   min-width: 170px;
 }
 .label-shield-name {
@@ -2464,7 +2475,7 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   transform: translateX(-50%);
   width: 82%;
   min-width: 0;
-  padding: 12px 14px 24px;
+  padding: 18px 14px 24px;
 }
 .flavor-tile .label-shield-name { font-size: 1rem; }
 .flavors-more {
@@ -2475,8 +2486,8 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
 }
 @media (max-width: 1024px) { .flavor-tiles { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px)  { .flavor-tiles { gap: 22px 12px; } .flavor-tile .label-shield { width: 90%; } .flavor-tile .label-shield-name { font-size: .85rem; } }
-.prod-card-tile { position: absolute; inset: 0; justify-content: flex-start; padding-top: 30px; }
-.prod-card .prod-card-tile .label-tile-logo { width: 118px; height: auto; min-height: 0; object-fit: contain; }
+.prod-card-tile { position: absolute; inset: 0; justify-content: flex-start; padding: 16% 10px 0; }
+.prod-card .prod-card-tile .prod-card-cutout { width: 100%; height: auto; min-height: 0; object-fit: contain; filter: drop-shadow(0 8px 14px rgba(0,0,0,.25)); }
 .prod-card:hover .prod-card-tile { transform: none; }
 .hist-seal { position: absolute; top: -18px; left: -18px; z-index: 5; }
 .hist-seal strong { font-size: 1.35rem; margin: 2px 0 0; }

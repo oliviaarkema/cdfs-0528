@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261222b">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261222d">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -131,6 +131,12 @@
   .p-card-seal { position: absolute; top: 14px; right: 14px; width: 70px; height: 70px; font-size: .5rem; }
   .p-card-seal strong { font-size: 1.2rem; }
   .p-card-tile { height: 210px; }
+  .p-card-cutout { height: 210px; background: #fff; display: flex; align-items: center; justify-content: center; padding: 18px 20px; }
+  .p-card-cutout img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform .5s ease; }
+  .p-card:hover .p-card-cutout img { transform: scale(1.03); }
+  .p-card-cutout--pair { gap: 0; }
+  .p-card-cutout--pair img { max-width: 56%; }
+  .p-card-cutout--pair img + img { margin-left: -12%; margin-top: 34px; }
   .p-card-body {
     padding: 20px 22px 24px;
     flex: 1;
@@ -577,10 +583,6 @@
   <div class="page-hero-bg" style="background-image:url('assets/images/Cammie\'s\ Cart.jpg'); background-position: center 50%;"></div>
   <div class="page-hero-overlay"></div>
   <div class="page-hero-content">
-    <div class="page-hero-eyebrow">
-      <div class="page-hero-eyebrow-dot"></div>
-      Country Dairy &nbsp;&middot;&nbsp; New Era, Michigan
-    </div>
     <h1 class="page-hero-title">Farm Fresh Products</h1>
     <p class="page-hero-sub">Made on our farm. Sold at our store and retailers across Michigan.</p>
   </div>
@@ -635,9 +637,9 @@
       <!-- Sour Cream & Chip Dip -->
       <div class="p-card-bare reveal reveal-delay-2" id="cultured">
         <div class="p-card">
-          <div class="p-card-img-wrap label-tile p-card-tile" role="img" aria-label="Country Dairy sour cream and chip dip label">
-            <img src="assets/logo.png" alt="" class="label-tile-logo">
-            <div class="label-shield"><span class="label-shield-name">Sour Cream</span><span class="label-shield-sub">&amp; Chip Dip</span></div>
+          <div class="p-card-img-wrap p-card-cutout p-card-cutout--pair">
+            <img src="assets/images/products/sour-cream.webp" alt="Country Dairy Sour Cream 16 oz tub" loading="lazy">
+            <img src="assets/images/products/french-onion-dip.webp" alt="Country Dairy French Onion Dip 16 oz tub" loading="lazy">
           </div>
           <div class="p-card-body">
             <div class="p-card-name">Sour Cream &amp; Chip Dip</div>
@@ -652,9 +654,8 @@
       <!-- Butter -->
       <div class="p-card-bare reveal" id="butter">
         <div class="p-card">
-          <div class="p-card-img-wrap label-tile p-card-tile" role="img" aria-label="Country Dairy farmhouse butter label">
-            <img src="assets/logo.png" alt="" class="label-tile-logo">
-            <div class="label-shield"><span class="label-shield-name">Farmhouse</span><span class="label-shield-sub">Butter</span></div>
+          <div class="p-card-img-wrap p-card-cutout">
+            <img src="assets/images/products/butter-tubs.webp" alt="Stacked tubs of Country Dairy butter" loading="lazy">
           </div>
           <div class="p-card-body">
             <div class="p-card-name">Butter</div>
