@@ -2446,46 +2446,62 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
 }
 .label-tile-logo { width: 74px; height: auto; }
 
-/* Homepage flavors: photo tiles with label shields */
-.flavor-tiles {
+/* Homepage flavors: a slow marquee of every flavor photo with a label shield */
+.flavor-marquee {
+  display: flex;
+  width: 100vw;
+  margin: 8px 0 44px calc(50% - 50vw);
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%);
+}
+.flavor-marquee-track {
   list-style: none;
-  padding: 0;
-  margin: 0 0 28px;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 28px 20px;
+  margin: 0;
+  padding: 0 22px 0 0;
+  display: flex;
+  gap: 22px;
+  flex-shrink: 0;
+  animation: flavorMarquee 110s linear infinite;
+}
+.flavor-marquee:hover .flavor-marquee-track,
+.flavor-marquee:focus-within .flavor-marquee-track { animation-play-state: paused; }
+@keyframes flavorMarquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flavor-marquee { overflow-x: auto; }
+  .flavor-marquee-track { animation: none; }
+  .flavor-marquee-track[aria-hidden="true"] { display: none; }
 }
 .flavor-tile {
   position: relative;
-  padding-bottom: 34px;
+  flex: 0 0 250px;
+  padding-bottom: 30px;
 }
 .flavor-tile img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
   border-radius: var(--radius);
   box-shadow: var(--shadow-soft);
-  transition: transform .5s cubic-bezier(.22,1,.36,1);
 }
-.flavor-tile:hover img { transform: translateY(-3px); }
 .flavor-tile .label-shield {
   position: absolute;
   left: 50%;
   bottom: 0;
   transform: translateX(-50%);
-  width: 82%;
+  width: 84%;
   min-width: 0;
-  padding: 18px 14px 24px;
+  padding: 16px 12px 22px;
 }
-.flavor-tile .label-shield-name { font-size: 1rem; }
-.flavors-more {
-  font-family: var(--font-body);
-  color: #fff;
-  font-size: .95rem;
-  margin: 0 auto 36px;
+.flavor-tile .label-shield-name { font-size: .98rem; }
+@media (max-width: 600px) {
+  .flavor-tile { flex-basis: 200px; }
+  .flavor-tile .label-shield-name { font-size: .85rem; }
 }
-@media (max-width: 1024px) { .flavor-tiles { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 480px)  { .flavor-tiles { gap: 22px 12px; } .flavor-tile .label-shield { width: 90%; } .flavor-tile .label-shield-name { font-size: .85rem; } }
 .prod-card-tile { position: absolute; inset: 0; justify-content: flex-start; padding: 16% 10px 0; }
 .prod-card .prod-card-tile .prod-card-cutout { width: 100%; height: auto; min-height: 0; object-fit: contain; filter: drop-shadow(0 8px 14px rgba(0,0,0,.25)); }
 .prod-card:hover .prod-card-tile { transform: none; }
