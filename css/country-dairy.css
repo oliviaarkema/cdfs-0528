@@ -2470,11 +2470,32 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   from { transform: translateX(0); }
   to   { transform: translateX(-100%); }
 }
+/* Reduce motion: keep it moving, but much slower; visitors can pause it with the button */
 @media (prefers-reduced-motion: reduce) {
-  .flavor-marquee { overflow-x: auto; }
-  .flavor-marquee-track { animation: none; }
-  .flavor-marquee-track[aria-hidden="true"] { display: none; }
+  .flavor-marquee-track { animation-duration: 240s; }
 }
+.flavor-marquee.is-paused .flavor-marquee-track { animation-play-state: paused; }
+.flavor-marquee-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -24px auto 32px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.flavor-marquee-toggle:hover { background: rgba(255,255,255,.2); }
+.flavor-marquee-toggle:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.flavor-marquee-toggle svg { width: 12px; height: 12px; fill: currentColor; }
+.flavor-marquee-toggle .icon-play { display: none; }
+.flavor-marquee-toggle[aria-pressed="true"] .icon-play { display: block; }
+.flavor-marquee-toggle[aria-pressed="true"] .icon-pause { display: none; }
 .flavor-tile {
   position: relative;
   flex: 0 0 250px;
@@ -2717,7 +2738,7 @@ html.show-announce .announce-bar {
   .hero { justify-content: flex-start; }
   .hero-content {
     max-width: 640px;
-    margin-left: max(48px, calc((100vw - 1320px) / 2));
+    margin-left: clamp(64px, 10vw, 260px);
     padding-left: 0;
     padding-right: 0;
   }
@@ -2732,4 +2753,8 @@ html.show-announce .announce-bar {
   .hero-bg, .hero-overlay { bottom: auto; height: 500px; }
   .hero-bg { background-position: 80% 30%; }
   .hero-content { padding: 420px 14px 48px; }
+}
+@media (min-width: 1000px) and (max-width: 1279px) {
+  .hero-content { max-width: 580px; }
+  .hero-panel-inner { padding-left: 40px; padding-right: 40px; }
 }

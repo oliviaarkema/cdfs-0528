@@ -153,3 +153,17 @@ if (statsEl) statObserver.observe(statsEl);
 
   setTimeout(open, 1200);
 })();
+
+// ── Flavor marquee pause / play ──
+(function () {
+  const btn = document.querySelector('.flavor-marquee-toggle');
+  const marquee = document.querySelector('.flavor-marquee');
+  if (!btn || !marquee) return;
+  const label = btn.querySelector('.flavor-marquee-toggle-text');
+  btn.addEventListener('click', () => {
+    const paused = btn.getAttribute('aria-pressed') !== 'true';
+    btn.setAttribute('aria-pressed', String(paused));
+    marquee.classList.toggle('is-paused', paused);
+    label.textContent = paused ? 'Play flavors' : 'Pause flavors';
+  });
+})();
