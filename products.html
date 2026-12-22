@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/country-dairy.css?v=20261222i">
+<link rel="stylesheet" href="css/country-dairy.css?v=20261223b">
 <style>
 
   /* ── Page Hero ─────────────────────────────────── */
@@ -60,9 +60,10 @@
   .page-hero-eyebrow-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green-bright); }
   .page-hero-title {
     font-family: var(--font-serif); font-size: clamp(2.4rem, 5vw, 3.4rem);
-    font-weight: 400; color: #fff; line-height: 1.05;
+    font-weight: 700; color: #fff; line-height: 1.05;
     opacity: 0; animation: fadeUp .9s .4s forwards;
-  }
+  letter-spacing: -.01em;
+}
   .page-hero-title em { font-style: italic; color: inherit; }
   .page-hero-sub {
     font-size: 1rem; font-weight: 300; color: #fff;
@@ -81,9 +82,10 @@
   .products-headline {
     font-family: var(--font-serif);
     font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-    font-weight: 400; color: var(--dark-brown); line-height: 1.12;
+    font-weight: 700; color: var(--green-dark); line-height: 1.12;
     margin-bottom: 14px;
-  }
+  letter-spacing: -.01em;
+}
   .products-headline em { font-style: italic; color: inherit; }
   .products-sub {
     font-size: 1rem; color: var(--text-muted); font-weight: 300;
@@ -149,9 +151,10 @@
     color: var(--ink); margin-bottom: 8px;
   }
   .p-card-name {
-    font-family: var(--font-serif); font-size: 1.25rem; font-weight: 400;
-    color: var(--dark-brown); line-height: 1.2; margin-bottom: 8px;
-  }
+    font-family: var(--font-serif); font-size: 1.25rem; font-weight: 700;
+    color: var(--green-dark); line-height: 1.2; margin-bottom: 8px;
+  letter-spacing: -.01em;
+}
   .p-card-desc {
     font-size: .86rem; color: var(--text-muted);
     line-height: 1.65; font-weight: 300;
@@ -189,9 +192,10 @@
   .milk-headline {
     font-family: var(--font-serif);
     font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-    font-weight: 400; color: var(--dark-brown); line-height: 1.12;
+    font-weight: 700; color: var(--green-dark); line-height: 1.12;
     margin: 10px 0 14px;
-  }
+  letter-spacing: -.01em;
+}
   .milk-headline em { font-style: italic; color: inherit; }
   .milk-sub {
     font-size: 1rem; color: var(--text-muted); font-weight: 300;
@@ -270,9 +274,10 @@
 
   /* Variety grid */
   .milk-varieties-title {
-    font-family: var(--font-serif); font-size: 1.4rem; font-weight: 400;
-    color: var(--dark-brown); margin-bottom: 24px;
-  }
+    font-family: var(--font-serif); font-size: 1.4rem; font-weight: 700;
+    color: var(--green-dark); margin-bottom: 24px;
+  letter-spacing: -.01em;
+}
   .milk-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -300,9 +305,10 @@
   .milk-card:hover .milk-card-img { transform: scale(1.04); }
   .milk-card-body { padding: 16px 18px 20px; }
   .milk-card-name {
-    font-family: var(--font-serif); font-size: 1rem; font-weight: 400;
-    color: var(--dark-brown); line-height: 1.25; margin-bottom: 10px;
-  }
+    font-family: var(--font-serif); font-size: 1rem; font-weight: 700;
+    color: var(--green-dark); line-height: 1.25; margin-bottom: 10px;
+  letter-spacing: -.01em;
+}
   .milk-card-sizes {
     display: flex; flex-wrap: wrap; gap: 6px;
   }
@@ -343,9 +349,10 @@
   .order-headline {
     font-family: var(--font-serif);
     font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-    font-weight: 400; color: var(--dark-brown); line-height: 1.12;
+    font-weight: 700; color: var(--green-dark); line-height: 1.12;
     margin-bottom: 14px;
-  }
+  letter-spacing: -.01em;
+}
   .order-headline em { font-style: italic; color: inherit; }
   .order-body {
     font-size: 1rem; color: var(--text-muted); font-weight: 300;
@@ -407,8 +414,9 @@
   .where-copy { }
   .where-headline {
     font-family: var(--font-serif); font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-    font-weight: 400; color: #fff; line-height: 1.12; margin-bottom: 16px;
-  }
+    font-weight: 700; color: #fff; line-height: 1.12; margin-bottom: 16px;
+  letter-spacing: -.01em;
+}
   .where-headline em { font-style: italic; color: inherit; }
   .where-body {
     font-size: .98rem; color: #fff;
@@ -932,7 +940,7 @@
 <!-- wave cert-strip → order online -->
 <div class="wavy-divider" style="background:#0b6722;">
   <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,30 C240,58 480,4 720,30 C960,56 1200,6 1440,30 L1440,60 L0,60 Z" fill="#f8f3eb"/>
+    <path d="M0,30 C240,58 480,4 720,30 C960,56 1200,6 1440,30 L1440,60 L0,60 Z" fill="#f1f6f2"/>
   </svg>
 </div>
 
@@ -974,7 +982,7 @@
 </section>
 
 <!-- wave order online → where to buy -->
-<div class="wavy-divider" style="background:#f8f3eb;">
+<div class="wavy-divider" style="background:#f1f6f2;">
   <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M0,20 C360,55 720,0 1080,35 C1260,52 1380,18 1440,28 L1440,60 L0,60 Z" fill="#0b6722"/>
   </svg>
@@ -1049,7 +1057,7 @@
 </section>
 
 <!-- ===================== FOOTER ===================== -->
-<footer class="footer" aria-label="Footer">
+<footer class="footer footer--on-green" aria-label="Footer">
   <div class="container">
     <div class="footer-inner">
       <div class="footer-brand">

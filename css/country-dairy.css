@@ -34,21 +34,21 @@
    CSS CUSTOM PROPERTIES
    ============================================================ */
 :root {
-  /* Brand greens: bright (logo) and dark (building). Everything else is cream or white. */
+  /* Brand greens: bright (logo) and dark (building). Neutrals are white and a pale green tint. */
   --green-bright:   #3dae2b;
   --green-dark:     #0b6722;
   --green-deep:     var(--green-dark);
   --green-text:     var(--green-dark);
   --green-light:    #fff;
-  --cream:          #f8f3eb;
-  --cream-dark:     #efe8d8;
-  --warm-white:     #fdfaf5;
+  --cream:          #f1f6f2;
+  --cream-dark:     #dfe9e1;
+  --warm-white:     #ffffff;
   --charcoal:       var(--green-dark);
   --terracotta:     var(--green-dark);
   --terracotta-light: #fff;
 
   /* One text color on light backgrounds; white on dark ones. */
-  --ink:            #2b1f0e;
+  --ink:            #17241b;
   --dark-brown:     var(--ink);
   --text-body:      var(--ink);
   --text-muted:     var(--ink);
@@ -104,7 +104,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    POLAROID FRAMES
    ============================================================ */
 .polaroid {
-  background: #fffef8;
+  background: #ffffff;
   padding: 12px 12px 44px;
   box-shadow: 2px 4px 14px rgba(0,0,0,.18), 0 1px 3px rgba(0,0,0,.1);
   display: inline-block;
@@ -163,7 +163,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    POLAROID WALL SECTION
    ============================================================ */
 .polaroid-wall {
-  background: #f0ebe0;
+  background: #f1f6f2;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='500' height='500' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
   background-size: 400px;
   padding: 48px 0 52px;
@@ -195,10 +195,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .pw-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.15;
   margin-bottom: 10px;
+  letter-spacing: -.01em;
 }
 .pw-headline em { font-style: italic; color: inherit; }
 .pw-sub {
@@ -281,7 +282,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    FARM TOUR CARDS
    ============================================================ */
 .ft-card {
-  background: #fffef8;
+  background: #ffffff;
   border-radius: 4px 18px 18px 4px;
   overflow: hidden;
   box-shadow: 2px 4px 18px rgba(0,0,0,.11), 0 1px 4px rgba(0,0,0,.07);
@@ -659,7 +660,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hero-headline {
   font-family: var(--font-serif);
   font-size: clamp(2.4rem, 5vw, 3.4rem);
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.08;
   letter-spacing: .01em;
@@ -743,9 +744,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hero-badge-year {
   font-family: var(--font-serif);
   font-size: 1.6rem;
-  font-weight: 400;
+  font-weight: 700;
   color: var(--terracotta-light);
   line-height: 1;
+  letter-spacing: -.01em;
 }
 .hero-badge-text {
   font-family: var(--font-sans);
@@ -766,7 +768,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    MARQUEE STRIP
    ============================================================ */
 .marquee-strip {
-  background: var(--green-bright);
+  background: var(--green-dark);
+  border-top: 3px solid var(--green-bright);
   overflow: hidden;
   padding: 14px 0;
 }
@@ -816,10 +819,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .intro-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.15;
   margin-bottom: 24px;
+  letter-spacing: -.01em;
 }
 .intro-headline em { font-style: italic; color: inherit; }
 .intro-body {
@@ -840,10 +844,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .stat-number {
   font-family: var(--font-serif);
   font-size: 2.4rem;
-  font-weight: 400;
-  color: var(--ink);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1;
   margin-bottom: 6px;
+  letter-spacing: -.01em;
 }
 .stat-label {
   font-family: var(--font-sans);
@@ -884,8 +889,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   display: block;
   font-family: var(--font-serif);
   font-size: 1.4rem;
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1;
+  letter-spacing: -.01em;
 }
 .intro-badge-float span {
   font-family: var(--font-sans);
@@ -972,8 +978,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ic-count-badge strong {
   font-family: var(--font-serif);
   font-size: 2rem;
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1;
+  letter-spacing: -.01em;
 }
 .ic-count-badge span {
   font-family: var(--font-sans);
@@ -986,10 +993,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ic-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.1;
   margin-bottom: 24px;
+  letter-spacing: -.01em;
 }
 .ic-headline em { font-style: italic; color: inherit; }
 .ic-body {
@@ -1047,9 +1055,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ft-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.1;
+  letter-spacing: -.01em;
 }
 .ft-headline em { font-style: italic; color: inherit; }
 .ft-desc {
@@ -1110,10 +1119,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ft-card-title {
   font-family: var(--font-serif);
   font-size: 1.4rem;
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.25;
   margin-bottom: 10px;
+  letter-spacing: -.01em;
 }
 .ft-card-text {
   font-size: .88rem;
@@ -1228,10 +1238,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .prod-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.1;
   margin-bottom: 18px;
+  letter-spacing: -.01em;
 }
 .prod-headline em { font-style: italic; color: inherit; }
 .prod-sub {
@@ -1285,9 +1296,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .prod-card-title {
   font-family: var(--font-serif);
   font-size: 1.3rem;
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.2;
+  letter-spacing: -.01em;
 }
 .prod-card-1 .prod-card-title { font-size: 1.9rem; }
 
@@ -1326,10 +1338,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .kf-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.08;
   margin-bottom: 22px;
+  letter-spacing: -.01em;
 }
 .kf-headline em { font-style: italic; color: inherit; }
 .kf-body {
@@ -1376,10 +1389,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ev-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.1;
   margin-bottom: 16px;
+  letter-spacing: -.01em;
 }
 .ev-headline em { font-style: italic; color: inherit; }
 .ev-sub {
@@ -1435,10 +1449,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .ev-card-title {
   font-family: var(--font-serif);
   font-size: 2rem;
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.15;
   margin-bottom: 12px;
+  letter-spacing: -.01em;
 }
 .ev-card-desc {
   font-size: .9rem;
@@ -1496,10 +1511,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   display: block;
   font-family: var(--font-serif);
   font-size: 1.2rem;
-  font-weight: 400;
+  font-weight: 700;
   color: var(--terracotta-light);
   line-height: 1;
   margin-bottom: 4px;
+  letter-spacing: -.01em;
 }
 .hist-centennial-badge span {
   font-family: var(--font-sans);
@@ -1512,10 +1528,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hist-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.1;
   margin-bottom: 24px;
+  letter-spacing: -.01em;
 }
 .hist-headline em { font-style: italic; color: inherit; }
 .hist-body {
@@ -1540,10 +1557,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hist-year-num {
   font-family: var(--font-serif);
   font-size: 1.1rem;
-  font-weight: 400;
-  color: var(--ink);
+  font-weight: 700;
+  color: var(--green-dark);
   min-width: 60px;
   line-height: 1.4;
+  letter-spacing: -.01em;
 }
 .hist-year-text {
   font-size: .9rem;
@@ -1572,10 +1590,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .test-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.2;
   margin-bottom: 12px;
+  letter-spacing: -.01em;
 }
 .test-headline em { font-style: italic; color: inherit; }
 .test-polaroid-row {
@@ -1634,9 +1653,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   justify-content: center;
   font-family: var(--font-serif);
   font-size: 1rem;
-  font-weight: 400;
+  font-weight: 700;
   color: var(--green-bright);
   flex-shrink: 0;
+  letter-spacing: -.01em;
 }
 .test-name {
   font-family: var(--font-sans);
@@ -1651,7 +1671,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    FAMILY MEMORY STRIP
    ============================================================ */
 .family-strip {
-  background: #e8e0d0;
+  background: #dfe9e1;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='500' height='500' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
   background-size: 380px;
   padding: 72px 0 80px;
@@ -1741,10 +1761,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .vc-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
-  color: var(--dark-brown);
+  font-weight: 700;
+  color: var(--green-dark);
   line-height: 1.1;
   margin-bottom: 22px;
+  letter-spacing: -.01em;
 }
 .vc-headline em { font-style: italic; color: inherit; }
 .vc-body {
@@ -1820,7 +1841,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    FOOTER
    ============================================================ */
 .footer {
-  background: var(--dark-brown);
+  background: var(--green-dark);
   padding: 52px 0 28px;
 }
 .footer-inner {
@@ -1834,10 +1855,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .footer-logo {
   font-family: var(--font-serif);
   font-size: 1.8rem;
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   margin-bottom: 6px;
   line-height: 1;
+  letter-spacing: -.01em;
 }
 .footer-logo-sub {
   font-family: var(--font-sans);
@@ -1989,10 +2011,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .flavors-headline {
   font-family: var(--font-serif);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
-  font-weight: 400;
+  font-weight: 700;
   color: #fff;
   line-height: 1.1;
   margin-bottom: 16px;
+  letter-spacing: -.01em;
 }
 .flavors-headline em { font-style: italic; color: inherit; }
 .flavors-sub {
@@ -2158,14 +2181,14 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   background: #2a7f1e;
   color: #fff;
   border: none;
-  border-radius: 6px;
-  padding: 14px 28px;
+  border-radius: 999px;
+  padding: 14px 30px;
   font-family: var(--font-sans);
   font-weight: 700;
   font-size: .8rem;
   letter-spacing: .1em;
   text-transform: uppercase;
-  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  box-shadow: none;
 }
 .btn:hover, .btn-primary:hover, .btn-outline:hover, .btn-outline-green:hover,
 .btn-dark:hover, .btn-terracotta:hover {
@@ -2374,6 +2397,8 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
   font-family: var(--font-serif);
   font-size: 1.15rem;
   line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -.01em;
 }
 .label-shield-sub {
   font-family: var(--font-sans);
@@ -2427,7 +2452,7 @@ p a:not(.btn), .fsk-drive-thru-note a, .fsk-hours-note a {
 .seal strong {
   display: block;
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 700;
   font-size: 1.5rem;
   letter-spacing: 0;
   line-height: 1;
@@ -2624,11 +2649,12 @@ html.show-announce .announce-bar {
 .promo-popup-body { padding: 22px 26px 26px; }
 .promo-popup-title {
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 700;
   font-size: 1.6rem;
   line-height: 1.15;
-  color: var(--ink);
+  color: var(--green-dark);
   margin-bottom: 10px;
+  letter-spacing: -.01em;
 }
 .promo-popup-text {
   font-size: .95rem;
@@ -2758,3 +2784,20 @@ html.show-announce .announce-bar {
   .hero-content { max-width: 580px; }
   .hero-panel-inner { padding-left: 40px; padding-right: 40px; }
 }
+
+/* Footer: green like the brand site, with a wave rising into it */
+.footer { position: relative; }
+.footer::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0;
+  top: -44px;
+  height: 45px;
+  background: var(--green-dark);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 45' preserveAspectRatio='none'%3E%3Cpath d='M0,24 C240,4 480,40 720,22 C960,6 1200,36 1440,18 L1440,45 L0,45 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 45' preserveAspectRatio='none'%3E%3Cpath d='M0,24 C240,4 480,40 720,22 C960,6 1200,36 1440,18 L1440,45 L0,45 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+/* Where the section above is already dark green, a thin rule separates them instead */
+.footer.footer--on-green { border-top: 1px solid rgba(255,255,255,.18); }
+.footer.footer--on-green::before { display: none; }
